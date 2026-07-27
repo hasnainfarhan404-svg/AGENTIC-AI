@@ -1,6 +1,5 @@
 import calendar
 import streamlit as st
-import tkinter as tk
 from datetime import datetime
 
 
@@ -162,6 +161,3 @@ class CalendarApp:
 
 
 if __name__ == "__main__":
-    root = tk.Tk()
-    app = CalendarApp(root)
-    root.mainloop()
