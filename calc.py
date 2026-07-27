@@ -161,6 +161,6 @@ class CalendarApp:
 
 
 if __name__ == "__main__":
-    root = tk.Tk()
+    root = st.St()
     app = CalendarApp(root)
     root.mainloop()
